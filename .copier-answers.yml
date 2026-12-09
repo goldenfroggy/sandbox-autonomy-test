@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: template-v0.1.6-16-g007e902
+_src_path: C:\Users\Admin\.gemini\antigravity\worktrees\ai_dev_blue_print\thuc_hien_s7_15
+enable_autonomy: true
+enable_ci: true
+enable_clean_code_gates: false
+engine_series: '0.1'
+engine_source: git+https://github.com/goldenfroggy/AI-dev-blueprint.git
+harnesses:
+- antigravity
+- claude
+package_name: sandbox_autonomy_test
+project_name: sandbox-autonomy-test
+stacks:
+- python
